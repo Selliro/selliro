@@ -997,7 +997,7 @@ $(function () {
         const typingElement = document.getElementById('typing-text');
         if (!typingElement) return;
 
-        const words = ['design.', 'develop.', 'solutions.'];
+        const words = ['sell.', 'convert.', 'scale.'];
         let currentWordIndex = 0;
         const typingSpeed = 60; // milliseconds per character (smooth typing)
         const deletingSpeed = 50; // milliseconds per character (visible one-by-one deletion)
@@ -1372,7 +1372,7 @@ function initWhatsAppFloat() {
     var btn = document.getElementById('whatsapp-float-btn');
     if (!btn) return;
     var msg = "Hi, I'm interested in this page: " + window.location.href;
-    btn.href = "https://wa.me/7411501872?text=" + encodeURIComponent(msg);
+    btn.href = "https://wa.me/917411501872?text=" + encodeURIComponent(msg);
 
     var shown = false;
     function tryShow() {

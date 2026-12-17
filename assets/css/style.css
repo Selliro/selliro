@@ -6914,6 +6914,7 @@ b, strong {
 
 .rolling-text .letter {
   display: inline-block;
+  white-space: pre; /* keep spaces, e.g. "ABOUT US" */
   transition: transform 0.5s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
